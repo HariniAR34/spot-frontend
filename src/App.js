@@ -2,7 +2,7 @@ import { useState } from 'react';
 import './App.css';
 
 function App() {
-  const apiBaseUrl = process.env.REACT_APP_API_URL || 'http://localhost:5001';
+  const apiBaseUrl = 'https://spot-backend-6qtt.onrender.com' || 'http://localhost:5001';
   const [formData, setFormData] = useState({ email: '', password: '' });
   const [fieldErrors, setFieldErrors] = useState({});
   const [submitError, setSubmitError] = useState('');
